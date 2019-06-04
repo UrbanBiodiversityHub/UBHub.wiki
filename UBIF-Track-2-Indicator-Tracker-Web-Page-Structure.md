@@ -10,3 +10,4 @@ Web Pages:
 * Status Report 
 
 3. Select and generate reports with text, graphs, and tables.
+Traffic lights style charts issue can be found here: https://github.com/glenpierce/UBHub/issues/61
